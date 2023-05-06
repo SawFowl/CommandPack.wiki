@@ -1,7 +1,7 @@
 Command | Permission | Description
 -- | -- | --
- ^ | commandpack.commands.user.команда | Базовый доступ к команде.
- ^ | commandpack.commands.staff.команда | Административный доступ к команде. При отсутствии базового доступа команда будет недоступна.
+ ^ | commandpack.commands.user.command | basic command access.
+ ^ | commandpack.commands.staff.command | administrative access to the command. If there is no basic access the command will not be available.
 /hat | commandpack.commands.user.hat \| commandpack.commands.staff.hat | Put item on head. The administrative permutation allows you to put the item on another player's head.
 /suicide | commandpack.commands.user.suicide | suicide.
 /setspawn | commandpack.commands.staff.setspawn | Set a spawn point.
@@ -34,8 +34,8 @@ Command | Permission | Description
 /weather | commandpack.commands.user.weather \| commandpack.commands.staff.weather | Change the weather.  \| An additional permissions allows access to change the weather of a specific world The administrative permissions allow you to specify the target world.
 /time | commandpack.commands.user.time \| commandpack.commands.staff.time | Change game world time An additional permissive gives access to change the time of a specific world Administrative permissive allows you to specify the target world.
 /craftingtable | commandpack.commands.user.craftingtable \| commandpack.commands.staff.craftingtable | Opening a workbench An administrative permutation allows you to open a workbench for another player.
-/commandpack.commands.user.anvil \| commandpack.commands.staff.anvil | Anvil opening An administrative permutation allows you to open an anvil for another player.
-/commandpack.commands.user.enchantmenttable \| commandpack.commands.staff.enchantmenttable | Open an enchantmenttable. The level of the table is specified in the metaperms Administrative permissions allows you to open the enchantment table for another player.
+/anvil | commandpack.commands.user.anvil \| commandpack.commands.staff.anvil | Anvil opening An administrative permutation allows you to open an anvil for another player.
+enchantmenttable | commandpack.commands.user.enchantmenttable \| commandpack.commands.staff.enchantmenttable | Open an enchantmenttable. The level of the table is specified in the metaperms Administrative permissions allows you to open the enchantment table for another player.
 /enchant | commandpack.commands.commands.staff.enchanttable | Enchant an object in your hand WARNING! Any enchantment with any level can be applied.
 /backpack | commandpack.commands.user.backpack \| commandpack.commands.staff.backpack | Backpack opening. The number of available slot lines is specified in the metaperms Administrative permissions allows you to view the backpacks of other players.
 /feed | commandpack.commands.user.feed \| commandpack.commands.staff.feed | Restore satiety The administrative permutation allows you to restore satiety to another player.
