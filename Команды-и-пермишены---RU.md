@@ -63,6 +63,22 @@ commandpack.commands.ignore.delay.othercommand | Игнорирование за
 commandpack.commands.ignore.price | Игнорирование установленной цены на выполнение команды.
 
 
+### Пермишены доступа
+Пример
+`commandpack.access.gamemode.creative` - Предоставит игроку включать режим игры `креатив`.
+
+Пермишн | Описание
+-- | --
+commandpack.access.warps | Доступ к административному варпу.
+commandpack.access.worlds.randomteleport | Доступ к телепортации в случайные координаты в конкретном мире.
+commandpack.access.gamemode | Доступ к режиму игры.
+commandpack.access.weather | Доступ к установке выбранной погоды.
+commandpack.access.worlds.weather | Доступ к смене погоды в конкретном мире.
+commandpack.access.time | Доступ к установке выбранного времени - `morning`, `day`, `evening`, `night`, `add`.
+commandpack.access.worlds.time | Доступ к смене времени в конкретном мире.
+commandpack.access.kit | Доступ к получению конкретного набора, если он требует разрешение.
+
+
 ### Метапермы
 Пример установки метаперма при помощи плагина LuckPerms: \
 `lp group default meta set commandpack.limits.home 3` - Лимит точек дома игрока для группы по умолчанию будет равен 3.
