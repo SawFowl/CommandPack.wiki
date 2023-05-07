@@ -37,7 +37,7 @@
 /time | commandpack.commands.user.time<br>commandpack.commands.staff.time | Изменение времени игрового мира.<br>Дополнительным пермишеном открывается доступ к смене времени конкретном мире<br>Административный пермишн позволяет указать целевой мир.
 /craftingtable | commandpack.commands.user.craftingtable<br>commandpack.commands.staff.craftingtable | Открытие верстака.<br>Административный пермишн позволяет открыть верстак другому игроку.
 /anvil | commandpack.commands.user.anvil<br>commandpack.commands.staff.anvil | Открытие наковальни<br>Административный пермишн позволяет открыть наковальню другому игроку.
-/enchantmenttable | commandpack.commands.user.enchantmenttable<br>commandpack.commands.staff.enchantmenttable | Открытие стола зачарований. Уровень стола указывается в метапермах<br>Административный пермишн позволяет открыть стол зачарований другому игроку.
+/enchantmenttable | commandpack.commands.user.enchantmenttable<br>commandpack.commands.staff.enchantmenttable | Открытие стола зачарований. Уровень стола указывается в метапермах.<br>Административный пермишн позволяет открыть стол зачарований другому игроку.
 /enchant | commandpack.commands.staff.enchant | Зачарование предмета в руке<br>ВНИМАНИЕ! Применяются любые чары с любым уровнем.
 /backpack | commandpack.commands.user.backpack<br>commandpack.commands.staff.backpack | Открытие рюкзака. Число доступных строк слотов указывается в метапермах<br>Административный пермишн позволяет просматривать рюкзаки других игроков.
 /feed | commandpack.commands.user.feed<br>commandpack.commands.staff.feed | Восстановление сытости.<br>Административный пермишн позволяет восстановить сытость другому игроку.
