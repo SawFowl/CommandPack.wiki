@@ -2,8 +2,8 @@ Commands can have aliases. Viewing and setting is done in the configuration file
 
 Command | Permission | Description
 -- | -- | --
- ^ | commandpack.commands.user.<command> | Basic command access.
- ^ | commandpack.commands.staff.<command> | Administrative access to the command. If there is no basic access the command will not be available.
+ ^ | commandpack.commands.user.\<command> | Basic command access.
+ ^ | commandpack.commands.staff.\<command> | Administrative access to the command. If there is no basic access the command will not be available.
 /hat | commandpack.commands.user.hat <br> commandpack.commands.staff.hat | Put item on head. <br> The administrative permission allows you to put the item on another player's head.
 /suicide | commandpack.commands.user.suicide | suicide.
 /setspawn | commandpack.commands.staff.setspawn | Set a spawn point.
