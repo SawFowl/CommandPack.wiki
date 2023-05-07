@@ -22,7 +22,7 @@ Command | Permission | Description
 /back | commandpack.commands.commands.user.back | Teleportation to the previous location before the last teleportation or respawn.<br>The data is not saved when you stop the server.
 /clear | commandpack.commands.user.clear <br> commandpack.commands.staff.clear | Clear inventory.<br>Administrative permission allows you to clear the inventory of other players.
 /repair | commandpack.commands.user.repair <br> commandpack.commands.user.selectrepair <br> commandpack.commands.staff.repair | Repair an item in the main hand.    <br> An additional permission allows you to repair items in different parts of the inventory.    <br>Administrative permission allows you to repair items from other players.
-/enderchest | commandpack.commands.user.enderchest <br> commandpack.commands.staff.enderchest | View enderchest <br>An administrative permission allows you to view other players' enderchests.
+/enderchest | commandpack.commands.user.enderchest <br> commandpack.commands.staff.enderchest | View enderchest.<br>An administrative permission allows you to view other players' enderchests.
 /top | commandpack.commands.commands.user.top | Teleportation to the topmost point on which there is a solid block. The XZ coordinates do not change.
 /jump | commandpack.commands.user.jump | Teleportation in the direction of the gaze.
 /fly | commandpack.commands.user.fly <br> commandpack.commands.staff.fly | Enable and disable flight. <br>An administrative permission allows you to enable and disable flight in other players.
