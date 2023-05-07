@@ -56,7 +56,7 @@ Command | Permission | Description
 
 
 ### Permissions for command options.
-Each permission listed here can be applied to a specific command by adding `.command' at the end
+Each permission listed here can be applied to a specific command by adding `.<command>' at the end
 Permission | Description
 -- | --
 commandpack.commands.ignore.delay.timer | Ignore delayed command timer.
