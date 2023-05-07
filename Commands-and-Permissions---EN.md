@@ -1,3 +1,5 @@
+Commands can have aliases. Viewing and setting is done in the configuration file `Commands.conf`.
+
 Command | Permission | Description
 -- | -- | --
  ^ | commandpack.commands.user.command | Basic command access.
