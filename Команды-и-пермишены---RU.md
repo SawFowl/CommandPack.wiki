@@ -2,8 +2,8 @@
 
 Команда | Пермишн | Описание
 -- | -- | --
- ^ | commandpack.commands.user.команда | Базовый доступ к команде.
- ^ | commandpack.commands.staff.команда | Административный доступ к команде. При отсутствии базового доступа команда будет недоступна.
+ ^ | commandpack.commands.user.\<command> | Базовый доступ к команде.
+ ^ | commandpack.commands.staff.\<command> | Административный доступ к команде. При отсутствии базового доступа команда будет недоступна.
 /hat | commandpack.commands.user.hat<br>commandpack.commands.staff.hat | Надеть предмет на голову.<br>Административный пермишн позволяет одевать предмет на голову другому игроку.
 /suicide | commandpack.commands.user.suicide | Самоубийство.
 /setspawn | commandpack.commands.staff.setspawn | Установка точки спавна.
