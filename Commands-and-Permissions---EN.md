@@ -53,6 +53,7 @@ Command | Permission | Description
 /kit | commandpack.commands.user.kit | View and get kits. The conditions of kit availability are assigned through command `/kits` Viewing is always available.
 /kits | commandpack.commands.staff.kit | Managed kits.
 /afk | commandpack.commands.user.afk <br> commandpack.limits.unlimitafk | Switching AFK status.<br>An additional permission prevents a player from being kicked if he is absent for too long.
+/world | commandpack.commands.staff.world | Worlds management.
 
 
 ### Permissions for command options.
