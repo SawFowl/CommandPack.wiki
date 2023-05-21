@@ -95,3 +95,15 @@ commandpack.limits.speed | The maximum speed limit that the player can set.
 commandpack.limits.flyspeed | The limit of the maximum flight speed a player can set.
 commandpack.limits.enchantmenttable | The level of the enchantment table that opens with the command `/enchantmenttable`. Minimum 2, maximum 40.
 commandpack.limits.backpack | The limit of the rows of backpack slots. Minimum 1, maximum - 6.
+
+
+### Creating worlds
+Command `/world create <WorldType> <GeneratorType> <Name> [Seed] [GenerateFeatures] [BonusChest]`
+Argument | Description
+-- | --
+WorldType | World type (normal, nether, end, and other types registered by mods).
+GeneratorType | Generator type(normal, nether, end, empy).
+Name | World name. Will be converted to lowercase for the world id. The ID will become `sponge:name`.
+Seed | The seed of the world.
+GenerateFeatures | Generating objects in the world.
+BonusChest | Creating a bonus chest.
