@@ -53,6 +53,7 @@
 /kit | commandpack.commands.user.kit | Просмотр и получение наборов. Условия доступности набора назначаются через команду `/kits`.<br>Просмотр доступен всегда.
 /kits | commandpack.commands.staff.kit | Настройка наборов.
 /afk | commandpack.commands.user.afk<br>commandpack.limits.unlimitafk | Переключение статуса AFK.<br>Дополнительный пермишн предотвращает кик игрока при слишком долгом его отсутствии.
+/world | commandpack.commands.staff.world | Управление мирами.
 
 
 ### Пермишены для опций команд.
