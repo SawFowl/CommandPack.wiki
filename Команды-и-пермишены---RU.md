@@ -94,3 +94,15 @@ commandpack.limits.speed | Лимит максимальной скорости 
 commandpack.limits.flyspeed | Лимит максимальной скорости полета которую может установить игрок.
 commandpack.limits.enchantmenttable | Уровень стола зачарований который открывается командой `/enchantmenttable`. Минимум 2, максимум - 40.
 commandpack.limits.backpack | Лимит строк слотов рюкзака. Минимум 1, максимум - 6.
+
+
+### Создание миров
+Команда `/world create <WorldType> <GeneratorType> <Name> [Seed] [GenerateFeatures] [BonusChest]`
+Аргумент | Описание
+-- | --
+WorldType | Тип мира(обычный, нижний, край и прочие зарегистрированные модами типы).
+GeneratorType | Тип генератора(обычный, нижний, край, пустота).
+Name | Имя мира. Будет преобразовано в нижний регистр для id мира. ID примет вид `sponge:name`
+Seed | Сид мира.
+GenerateFeatures | Генерация объектов в мире.
+BonusChest | Создание бонусного сундука.
