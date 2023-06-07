@@ -55,6 +55,10 @@
 /afk | commandpack.commands.user.afk<br>commandpack.limits.unlimitafk | Переключение статуса AFK.<br>Дополнительный пермишн предотвращает кик игрока при слишком долгом его отсутствии.
 /commandspy | commandpack.commands.staff.commandspy | Прослушка команд которые выполняют другие игроки.
 /world | commandpack.commands.staff.world | Управление мирами.
+/ping | commandpack.commands.user.ping<br>commandpack.commands.staff.ping | Узнать свой пинг. Административный пермишн позволяет увидеть пинг другого игрока.
+/list | commandpack.commands.user.list<br>commandpack.commands.staff.list | Просмотреть список игроков. Административный пермишн позволяет увидеть в списке невидимых игроков.
+/seen | commandpack.commands.user.seen<br>commandpack.commands.staff.seen | Просмотр информации об игроке. Без административного пермишена часть информации будет скрыта, а игрок с невидимостью будет отображен как не в сети.
+/help | commandpack.commands.user.help | Просмотр справки. Все сообщения редактируются в файлах локализаций.
 
 
 ### Пермишены для опций команд.
