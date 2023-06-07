@@ -85,6 +85,7 @@ commandpack.access.worlds.weather | Access to change the weather in a specific w
 commandpack.access.time | Access to set the selected time - `morning`, `day`, `evening`, `night`, `add`.
 commandpack.access.worlds.time | Access to change the time in a particular world.
 commandpack.access.kit | Access to get a specific kit if it requires permission.
+commandpack.access.motd | Receive a personal greeting message when you login.
 
 
 ### Metaperms
