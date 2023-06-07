@@ -85,6 +85,8 @@ commandpack.access.worlds.weather | Доступ к смене погоды в �
 commandpack.access.time | Доступ к установке выбранного времени - `morning`, `day`, `evening`, `night`, `add`.
 commandpack.access.worlds.time | Доступ к смене времени в конкретном мире.
 commandpack.access.kit | Доступ к получению конкретного набора, если он требует разрешение.
+commandpack.access.motd | Получение личного приветственного сообщения при входе.
+
 
 
 ### Метапермы
