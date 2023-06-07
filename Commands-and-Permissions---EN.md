@@ -55,6 +55,10 @@ Command | Permission | Description
 /afk | commandpack.commands.user.afk <br> commandpack.limits.unlimitafk | Switching AFK status.<br>An additional permission prevents a player from being kicked if he is absent for too long.
 /commandspy | commandpack.commands.staff.commandspy | Listening to other players' commands.
 /world | commandpack.commands.staff.world | Worlds management.
+/ping | commandpack.commands.user.ping<br>commandpack.commands.staff.ping | Get your ping. Administrative permission allows you to see the ping of another player.
+/list | commandpack.commands.user.list<br>commandpack.commands.staff.list | View player list. The administrative permission allows you to see invisible players in the player list.
+/seen | commandpack.commands.user.seen<br>commandpack.commands.staff.seen | View information about the player. Without an administrative permissive, some information will be hidden, and the player with invisibility will be displayed as offline.
+/help | commandpack.commands.user.help | View Help. All messages are edited in the localization files.
 
 
 ### Permissions for command options.
