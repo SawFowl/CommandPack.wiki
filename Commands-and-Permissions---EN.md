@@ -86,6 +86,7 @@ commandpack.access.time | Access to set the selected time - `morning`, `day`, `e
 commandpack.access.worlds.time | Access to change the time in a particular world.
 commandpack.access.kit | Access to get a specific kit if it requires permission.
 commandpack.access.motd | Receive a personal greeting message when you login.
+commandpack.access.allmods | Allows you to enter the server with any mods on the client, regardless of the settings in the configuration of the plugin.
 
 
 ### Metaperms
@@ -101,6 +102,8 @@ commandpack.limits.speed | The maximum speed limit that the player can set.
 commandpack.limits.flyspeed | The limit of the maximum flight speed a player can set.
 commandpack.limits.enchantmenttable | The level of the enchantment table that opens with the command `/enchantmenttable`. Minimum 2, maximum 40.
 commandpack.limits.backpack | The limit of the rows of backpack slots. Minimum 1, maximum - 6.
+commandpack.keep.inventory | The chance of saving each item in the inventory when the player dies. Values above 100 are meaningless. Items that are not saved will fall to the ground.
+commandpack.keep.exp | The amount of experience that will be saved when the player dies. Unsaved experience will partially fall to the ground.
 
 
 ### Creating worlds
