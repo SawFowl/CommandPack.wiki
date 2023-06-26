@@ -111,7 +111,7 @@ Command `/world create <WorldType> <GeneratorType> <Name> [Seed] [GenerateFeatur
 Argument | Description
 -- | --
 WorldType | World type (normal, nether, end, and other types registered by mods).
-GeneratorType | Generator type(normal, nether, end, empy).
+GeneratorType | Generator type(normal, nether, end, empty).
 Name | World name. Will be converted to lowercase for the world id. The ID will become `sponge:name`.
 Seed | The seed of the world.
 GenerateFeatures | Generating objects in the world.
