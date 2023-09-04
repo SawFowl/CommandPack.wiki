@@ -59,6 +59,23 @@
 /list | commandpack.commands.user.list<br>commandpack.commands.staff.list | Просмотреть список игроков. Административный пермишн позволяет увидеть в списке невидимых игроков.
 /seen | commandpack.commands.user.seen<br>commandpack.commands.staff.seen | Просмотр информации об игроке. Без административного пермишена часть информации будет скрыта, а игрок с невидимостью будет отображен как не в сети.
 /help | commandpack.commands.user.help | Просмотр справки. Все сообщения редактируются в файлах локализаций.
+/glow | commandpack.commands.user.glow<br>commandpack.commands.staff.glow | Выдать игроку/сущности эффект свечения.<br>Административный пермишн позволяет указать целевого игрока.
+/flame | commandpack.commands.user.flame<br>commandpack.commands.staff.flame | Поджечь игрока/сущность.<br>Административный пермишн позволяет указать целевого игрока.
+/extinguish | commandpack.commands.user.extinguish<br>commandpack.commands.staff.extinguish | Потушить игрока/сущность.<br>Административный пермишн позволяет указать целевого игрока.
+/warns | commandpack.commands.user.warnings.self<br>commandpack.commands.user.warnings.other | Просмотр предупрежений игрока.<br>Дополнительный пермишн позволяет просмотреть предупреждения другого игрока.
+/banlist | commandpack.commands.user.banlist | Просмотр списка банов.
+/baninfo | commandpack.commands.user.baninfo | Просмотр информации о бане.
+/muteinfo | commandpack.commands.user.muteinfo | Просмотр информации о муте.
+/mutelist | commandpack.commands.user.mutelist | Просмотр списка мутов.
+/balance | commandpack.commands.user.balance.self<br>commandpack.commands.user.balance.other<br>commandpack.commands.user.balance.hiddenview | Просмотр баланса.<br>1 дополнительный пермишн позволяет смотреть баланс других игроков чей баланс не скрыт.<br>2 дополнительный пермишн позволяет смотреть баланс игроков, которые решили его скрыть.
+/balancetop | commandpack.commands.user.balance.top<br>commandpack.commands.user.balance.other<br>commandpack.commands.user.balance.hiddenview | Просмотр топа богачей. Для использования так же необходим пермишн просмотра баланса других игроков.<br>Дополнительный пермишн позволяет смотреть баланс игроков, которые решили его скрыть.
+/hidebalance | commandpack.commands.user.balance.hide<br>commandpack.commands.staff.economy | Скрытие своего баланса от просмотра другими игроками.<br>Административный пермишн позволяет показать целевой аккаунт.
+/pay | commandpack.commands.user.balance.pay | Передача денег другому игроку.
+/tell | commandpack.commands.user.tell<br>commandpack.commands.user.tell | Отправка личного сообщения игроку.<br>Административный пермишн позволяет писать сообщения игрокам с невидимостью.
+/reply | commandpack.commands.user.reply<br>commandpack.commands.user.reply | Ответить последнему написавшему личное сообщение.<br>Административный пермишн позволяет писать сообщения игрокам с невидимостью.
+
+
+
 
 
 ### Пермишены для опций команд.
@@ -87,6 +104,11 @@ commandpack.access.worlds.time | Доступ к смене времени в к
 commandpack.access.kit | Доступ к получению конкретного набора, если он требует разрешение.
 commandpack.access.motd | Получение личного приветственного сообщения при входе.
 commandpack.access.allmods | Позволяет заходить на сервер с любыми модами на клиенте, независимо от настроек в конфигурации плагина.
+commandpack.access.permanent.warn | Позволяет модератору выдавать игроку перманентное предупреждение.
+commandpack.access.permanent.mute | Позволяет модератору выдавать игроку перманентный мут.
+commandpack.access.permanent.ban | Позволяет модератору выдавать игроку перманентный бан.
+commandpack.access.hideconnect | Позволяет игроку с невидимостью входить без оповещения других игроков.
+commandpack.access.currency | Позволяет игроку видеть баланс в дополнительной валюте у других игроков, а так же передавать ее командой `/pay`. В разрешении указывается отображаемое имя валюты без декорирования в нижнем регистре.
 
 
 
