@@ -29,7 +29,7 @@
 /jump | commandpack.commands.user.jump | Телепортация в направлении взгляда.
 /fly | commandpack.commands.user.fly<br>commandpack.commands.staff.fly | Включение и отключение полета.<br>Административный пермишн позволяет включать и выключать полет у других игроков.
 /godmode | commandpack.commands.user.godmode<br>commandpack.commands.staff.godmode | Включение и выключение неуязвимости.<br>Административный пермишн позволяет включать и выключать неуязвимость у других игроков.
-/inventorysee | commandpack.commands.staff.inventorysee | Просмотр инвентаря других игроков.
+/inventorysee | commandpack.commands.user.inventorysee<br>commandpack.commands.staff.inventorysee | Просмотр инвентаря других игроков.<br>Административный пермишн позволяет изменять содержимое инвентаря.
 /speed | commandpack.commands.user.speed<br>commandpack.commands.user.flyspeed<br>commandpack.commands.staff.speed | Изменение скорости перемещения.<br>Дополнительный пермишн позволяет изменять скорость полета. Для этого необходимо быть в полете<br>Административный пермишн позволяет изменять скорость других игроков.
 /gamemode | commandpack.commands.staff.gamemode<br>commandpack.commands.staff.othergamemode | Изменение режима игры(выживание, креатив и так далее).<br>Дополнительный пермишн позволяет изменять режим игры у других игроков.
 /disposal | commandpack.commands.user.disposal | Открытие мусорной корзины вещи из которой удаляются сразу после закрытия.
