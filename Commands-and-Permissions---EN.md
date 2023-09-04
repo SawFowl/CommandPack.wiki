@@ -59,6 +59,20 @@ Command | Permission | Description
 /list | commandpack.commands.user.list<br>commandpack.commands.staff.list | View player list. The administrative permission allows you to see invisible players in the player list.
 /seen | commandpack.commands.user.seen<br>commandpack.commands.staff.seen | View information about the player. Without an administrative permissive, some information will be hidden, and the player with invisibility will be displayed as offline.
 /help | commandpack.commands.user.help | View Help. All messages are edited in the localization files.
+/glow | commandpack.commands.user.glow<br>commandpack.commands.staff.glow | Give the player/entity a glow effect.<br>Administrative permission allow you to specify a target player.
+/flame | commandpack.commands.user.flame<br>commandpack.commands.staff.flame | Set a player/entity on fire.<br>Administrative permission allow you to specify a target player.
+/extinguish | commandpack.commands.user.extinguish<br>commandpack.commands.staff.extinguish | Extinguish a player/entity.<br>Administrative permission allow you to specify a target player.
+/warns | commandpack.commands.user.warnings.self<br>commandpack.commands.user.warnings.other | Viewing player warnings.<br>An addition permision allows you to view another player's warnings.
+/banlist | commandpack.commands.user.banlist | View the list of bans.
+/baninfo | commandpack.commands.user.baninfo | View ban information.
+/muteinfo | commandpack.commands.user.muteinfo | View information about the mute.
+/mutelist | commandpack.commands.user.mutelist | Viewing the list of mutes.
+/balance | commandpack.commands.user.balance.self<br>commandpack.commands.user.balance.other<br>commandpack.commands.user.balance.hiddenview | Balance view.<br>1 additional permision allows you to see the balance of other players whose balance is not hidden.<br>2 additional permision allows you to watch the balance of players who choose to hide it.
+/balancetop | commandpack.commands.user.balance.top<br>commandpack.commands.user.balance.other<br>commandpack.commands.user.balance.hiddenview | View the top of the richest players. To use it you also need permision to view the balance of other players.<br>The optional permissive allows you to see the balance of players who choose to hide it.
+/hidebalance | commandpack.commands.user.balance.hide<br>commandpack.commands.staff.economy | Hiding your balance from being seen by other players.<br>Administrative permision allows you to specify a target account.
+/pay | commandpack.commands.user.balance.pay | Transferring money to another player.
+/tell | commandpack.commands.user.tell<br>commandpack.commands.user.tell | Sending a private message to a player.<br>Administrative permissions allow you to write messages to players with invisibility.
+/reply | commandpack.commands.user.reply<br>commandpack.commands.user.reply | Reply to the last person who wrote a private message.<br>Administrative permissions allow you to write messages to players with invisibility.
 
 
 ### Permissions for command options.
@@ -87,6 +101,11 @@ commandpack.access.worlds.time | Access to change the time in a particular world
 commandpack.access.kit | Access to get a specific kit if it requires permission.
 commandpack.access.motd | Receive a personal greeting message when you login.
 commandpack.access.allmods | Allows you to enter the server with any mods on the client, regardless of the settings in the configuration of the plugin.
+commandpack.access.permanent.warn | Allows a moderator to give a player a permanent warning.
+commandpack.access.permanent.mute | Allows a moderator to give a player a permanent mute.
+commandpack.access.permanent.ban | Allows a moderator to give a player a permanent ban.
+commandpack.access.hideconnect | Allows a player with invisibility to login to the server without alerting other players.
+commandpack.access.currency | Allows the player to see the balance in the additional currency of other players, as well as transfer it with the command `/pay`. The permission specifies the displayed currency name without decoration and in lower case.
 
 
 ### Metaperms
