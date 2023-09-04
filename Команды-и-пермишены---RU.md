@@ -69,7 +69,7 @@
 /mutelist | commandpack.commands.user.mutelist | Просмотр списка мутов.
 /balance | commandpack.commands.user.balance.self<br>commandpack.commands.user.balance.other<br>commandpack.commands.user.balance.hiddenview | Просмотр баланса.<br>1 дополнительный пермишн позволяет смотреть баланс других игроков чей баланс не скрыт.<br>2 дополнительный пермишн позволяет смотреть баланс игроков, которые решили его скрыть.
 /balancetop | commandpack.commands.user.balance.top<br>commandpack.commands.user.balance.other<br>commandpack.commands.user.balance.hiddenview | Просмотр топа богачей. Для использования так же необходим пермишн просмотра баланса других игроков.<br>Дополнительный пермишн позволяет смотреть баланс игроков, которые решили его скрыть.
-/hidebalance | commandpack.commands.user.balance.hide<br>commandpack.commands.staff.economy | Скрытие своего баланса от просмотра другими игроками.<br>Административный пермишн позволяет показать целевой аккаунт.
+/hidebalance | commandpack.commands.user.balance.hide<br>commandpack.commands.staff.economy | Скрытие своего баланса от просмотра другими игроками.<br>Административный пермишн позволяет указать целевой аккаунт.
 /pay | commandpack.commands.user.balance.pay | Передача денег другому игроку.
 /tell | commandpack.commands.user.tell<br>commandpack.commands.user.tell | Отправка личного сообщения игроку.<br>Административный пермишн позволяет писать сообщения игрокам с невидимостью.
 /reply | commandpack.commands.user.reply<br>commandpack.commands.user.reply | Ответить последнему написавшему личное сообщение.<br>Административный пермишн позволяет писать сообщения игрокам с невидимостью.
