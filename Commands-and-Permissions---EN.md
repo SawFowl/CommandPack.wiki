@@ -29,7 +29,7 @@ Command | Permission | Description
 /jump | commandpack.commands.user.jump | Teleportation in the direction of the gaze.
 /fly | commandpack.commands.user.fly <br> commandpack.commands.staff.fly | Enable and disable flight. <br>An administrative permission allows you to enable and disable flight in other players.
 /godmode | commandpack.commands.user.godmode <br> commandpack.commands.staff.godmode | Enable and disable invulnerability.<br>Administrative permission allows you to enable and disable invulnerability in other players.
-/inventorysee | commandpack.commands.staff.inventorysee | View the inventory of other players.
+/inventorysee | commandpack.commands.user.inventorysee<br>commandpack.commands.staff.inventorysee | View the inventory of other players.<br>Administrative permision allows you to change the contents of your inventory.
 /speed | commandpack.commands.user.speed <br> commandpack.commands.user.flyspeed <br> commandpack.commands.staff.speed | Change the movement speed An additional permission allows you to change the flight speed. To do this, you need to be in flight. <br> The administrative permission allows you to change the speed of other players.
 /gamemode | commandpack.commands.staff.gamemode <br> commandpack.commands.staff.othergamemode | Change the game mode (survival, creativity, etc.).<br>Additional permission allow you to change the game mode of other players.
 /disposal | commandpack.commands.commands.user.disposal | open the trash garbage can from which things are removed immediately after closing.
